@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DO Technology Solutions</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero {
+    width: 100%;
+    background: linear-gradient(135deg, #0a1628 0%, #1a2d50 50%, #0d2137 100%);
+    padding: 60px 20px 50px;
+    text-align: center;
+  }
+
+  .logo-container {
+    display: inline-block;
+    margin-bottom: 24px;
+  }
+
+  .tagline {
+    color: #94b8d8;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+  }
+
+  .content {
+    max-width: 900px;
+    width: 100%;
+    padding: 40px 20px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 32px;
+  }
+
+  .service-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid #e8ecf1;
+  }
+
+  .service-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a2d50;
+    margin-bottom: 8px;
+    border-left: 3px solid #2563eb;
+    padding-left: 10px;
+  }
+
+  .service-card p {
+    color: #5a6a7e;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .contact {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff;
+    border-radius: 12px;
+    margin-top: 32px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid #e8ecf1;
+  }
+
+  .contact h2 {
+    font-size: 1.4rem;
+    color: #1a2d50;
+    margin-bottom: 16px;
+  }
+
+  .contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 12px;
+  }
+
+  .contact-item {
+    color: #3a4a5e;
+    font-size: 1rem;
+  }
+
+  .contact-item a {
+    color: #2563eb;
+    text-decoration: none;
+  }
+
+  .contact-item a:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: #8a96a6;
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="logo-container">
+    <!-- DO Technology Solutions Logo (from business cards) -->
+    <svg width="320" height="240" viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Phone (left) -->
+      <rect x="12" y="100" width="24" height="40" rx="4" stroke="#2563eb" stroke-width="5"/>
+      <circle cx="24" cy="133" r="2.5" fill="#2563eb"/>
+      <!-- Monitor -->
+      <rect x="45" y="5" width="130" height="85" rx="6" stroke="#2563eb" stroke-width="6"/>
+      <text x="110" y="62" font-family="Manrope,sans-serif" font-weight="800" font-size="34" fill="#2563eb" text-anchor="middle">DO</text>
+      <!-- Stand -->
+      <line x1="110" y1="90" x2="110" y2="104" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+      <!-- Keyboard -->
+      <rect x="40" y="104" width="140" height="42" rx="6" stroke="#2563eb" stroke-width="5"/>
+      <!-- Row 1: TECHNOLOGY keys -->
+      <rect x="49" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="54.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">T</text>
+      <rect x="62" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="67.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">E</text>
+      <rect x="75" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="80.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">C</text>
+      <rect x="88" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="93.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">H</text>
+      <rect x="101" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="106.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">N</text>
+      <rect x="114" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="119.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">O</text>
+      <rect x="127" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="132.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">L</text>
+      <rect x="140" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="145.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">O</text>
+      <rect x="153" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="158.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">G</text>
+      <rect x="166" y="109" width="11" height="11" rx="2" fill="#2563eb"/><text x="171.5" y="117.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">Y</text>
+      <!-- Row 2: SOLUTIONS keys -->
+      <rect x="55" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="60.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">S</text>
+      <rect x="68" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="73.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">O</text>
+      <rect x="81" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="86.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">L</text>
+      <rect x="94" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="99.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">U</text>
+      <rect x="107" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="112.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">T</text>
+      <rect x="120" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="125.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">I</text>
+      <rect x="133" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="138.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">O</text>
+      <rect x="146" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="151.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">N</text>
+      <rect x="159" y="123" width="11" height="11" rx="2" fill="#2563eb"/><text x="164.5" y="131.5" font-family="Manrope,sans-serif" font-weight="800" font-size="6" fill="#fff" text-anchor="middle">S</text>
+      <!-- Mouse (right) -->
+      <rect x="184" y="106" width="24" height="36" rx="12" stroke="#2563eb" stroke-width="5"/>
+    </svg>
+  </div>
+  <p class="tagline">Professional IT Services for Northeast Pennsylvania</p>
+</div>
+
+<div class="content">
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>PC &amp; Device Setup</h3>
+      <p>New computer setup, data migration, tune-ups, and troubleshooting for all your devices.</p>
+    </div>
+    <div class="service-card">
+      <h3>Virus &amp; Malware Removal</h3>
+      <p>Thorough malware removal, security hardening, and scam prevention to keep you safe.</p>
+    </div>
+    <div class="service-card">
+      <h3>Network &amp; Wi-Fi</h3>
+      <p>Router setup, Wi-Fi troubleshooting, and home or small office networking solutions.</p>
+    </div>
+    <div class="service-card">
+      <h3>Smart Home &amp; Streaming</h3>
+      <p>TV mounting, streaming device setup, smart home installation, and cable-cutting guidance.</p>
+    </div>
+    <div class="service-card">
+      <h3>Senior Tech Help</h3>
+      <p>Patient, friendly tutoring on phones, tablets, email, video calling, and staying safe online.</p>
+    </div>
+    <div class="service-card">
+      <h3>Data Recovery &amp; Backup</h3>
+      <p>Get your files back and set up automatic backups so you never lose important data again.</p>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h2>Get In Touch</h2>
+    <p style="color:#5a6a7e; margin-bottom: 16px;">No fix, no fee &mdash; flat-rate pricing with no hourly meter.</p>
+    <div class="contact-info">
+      <span class="contact-item"><a href="tel:+12013581783">(201) 358-1783</a></span>
+      <span class="contact-item"><a href="mailto:tsarro@dotechnologysolutions.net">tsarro@dotechnologysolutions.net</a></span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 DO Technology Solutions LLC &mdash; Pike County, PA
+</footer>
+
+</body>
+</html>
